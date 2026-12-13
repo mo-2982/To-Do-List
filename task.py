@@ -5,7 +5,7 @@ class Task:
         self.priority = priority
         
     def __str__(self):
-        return(f"[{self.priority}]{self.name}_{self.description} ")
+        return(f"[{self.priority}] {self.name} - {self.description}")
     
     
 
